@@ -1,0 +1,50 @@
+{
+  "app": {
+    "name": "Groww MF Facts FAQ Assistant (HDFC)",
+    "disclaimer": "Facts-only. No investment advice.",
+    "educational_link": "https://www.amfiindia.com/investor-corner/knowledge-center",
+    "freshness_date_format": "%Y-%m-%d"
+  },
+  "sources": {
+    "allowed_urls": [
+      "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
+      "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+      "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+      "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
+      "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+    ]
+  },
+  "paths": {
+    "raw_dir": "data/raw",
+    "raw_pages_dir": "data/raw/pages",
+    "raw_metadata_file": "data/raw/metadata.json",
+    "processed_dir": "data/processed",
+    "chunks_file": "data/processed/chunks.jsonl",
+    "embeddings_meta_file": "data/processed/embeddings_meta.jsonl",
+    "chroma_dir": "vectorstore/chroma",
+    "retrieval_logs_dir": "logs/retrieval"
+  },
+  "chunking": {
+    "strategy": "heading_or_fixed",
+    "chunk_size": 800,
+    "chunk_overlap": 120
+  },
+  "embedding": {
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2"
+  },
+  "vector_db": {
+    "provider": "chromadb",
+    "persist_dir": "vectorstore/chroma",
+    "collection_name": "groww_hdfc_mf_faq"
+  },
+  "retrieval": {
+    "top_k": 5
+  },
+  "llm": {
+    "provider": "gemini",
+    "model_env": "GEMINI_MODEL",
+    "api_key_env": "GEMINI_API_KEY",
+    "temperature": 0.1,
+    "max_tokens": 300
+  }
+}
