@@ -8,6 +8,9 @@ from src.config import load_config
 from src.utils import ensure_dir, now_iso
 
 
+_MODEL_CACHE: dict[str, Any] = {}
+
+
 class EmbeddingModel:
     """Lazy-loaded sentence-transformers embedding model wrapper."""
 
@@ -17,6 +20,10 @@ class EmbeddingModel:
 
     def _load(self):
         if self._model is None:
+            cached = _MODEL_CACHE.get(self.model_name)
+            if cached is not None:
+                self._model = cached
+                return self._model
             try:
                 from sentence_transformers import SentenceTransformer  # type: ignore
             except Exception as exc:  # noqa: BLE001
@@ -24,6 +31,7 @@ class EmbeddingModel:
                     "sentence-transformers is required for embeddings. Install dependencies from requirements.txt."
                 ) from exc
             self._model = SentenceTransformer(self.model_name)
+            _MODEL_CACHE[self.model_name] = self._model
         return self._model
 
     def embed_texts(self, texts: list[str], batch_size: int = 32) -> list[list[float]]:
