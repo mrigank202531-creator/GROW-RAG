@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import html
+import os
 from pathlib import Path
 from typing import Any
 
@@ -10,6 +11,16 @@ import streamlit as st
 ROOT = Path(__file__).resolve().parents[2]
 if str(ROOT) not in __import__("sys").path:
     __import__("sys").path.insert(0, str(ROOT))
+
+# Streamlit Cloud stores secrets in TOML (st.secrets). Bridge them to os.environ
+# so existing os.getenv()-based config/LLM code works without changes.
+try:
+    for _k, _v in st.secrets.items():
+        if isinstance(_k, str) and isinstance(_v, str):
+            os.environ.setdefault(_k, _v)
+except Exception:
+    # No secrets configured locally; .env/os env vars may still be used.
+    pass
 
 from src.rag.query_pipeline import answer_query  # noqa: E402
 
