@@ -214,7 +214,11 @@ def answer_query(query: str, config_path: str | Path = "config/app.json") -> dic
             if m:
                 citation_url = m.group(0).rstrip('.,;]')
         except Exception:
-            answer = build_fallback_answer(citation_url=citation_url, freshness_date=freshness_date, reason="not_found")
+            # Smooth fallback for quota/rate-limit/model errors: return extractive answer instead of "not found".
+            answer = _local_extract_answer(query, chunks, citation_url, freshness_date)
+            m = re.search(r"https?://[^\s)]+", answer)
+            if m:
+                citation_url = m.group(0).rstrip('.,;]')
 
         if f"Last updated from sources: {freshness_date}" not in answer:
             # Append/replace freshness line.
