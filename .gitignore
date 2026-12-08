@@ -12,8 +12,8 @@ venv/
 # OS / editor
 .DS_Store
 
-# Generated runtime artifacts (can be rebuilt)
-vectorstore/chroma/
+# Generated runtime artifacts
+# vectorstore/chroma/ is committed for demo deployment (Streamlit Cloud)
 logs/
 
 # Optional local caches
