@@ -723,7 +723,7 @@ US Stocks
 2026
 Groww. All rights reserved.
 Version:
-8.2.6
+8.2.8
 Share Market
 Indices
 F&O

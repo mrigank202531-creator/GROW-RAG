@@ -2,51 +2,51 @@
   {
     "source_url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
     "page_title": "HDFC Mutual Fund - Latest MF Schemes, NAV, Performance & Returns 2026 - Groww",
-    "fetched_at": "2026-12-08T11:39:08+05:30",
+    "fetched_at": "2026-12-08T17:27:01+00:00",
     "http_status": 200,
     "content_path": "data/raw/pages/mutual-funds-amc-hdfc-mutual-funds.html",
     "text_path": "data/raw/pages/mutual-funds-amc-hdfc-mutual-funds.txt",
-    "content_hash": "f85349155b59b6083bb8647b9743e69a2874a93ec2cc263905547c8f9632a25e",
+    "content_hash": "752a68774f68216ee49b8f85260d3bad8675f0504917b5c24f128fcdebdf67f3",
     "char_count": 23306
   },
   {
     "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
     "page_title": "HDFC Large Cap Fund Direct Growth - NAV, Mutual Fund Performance & Portfolio",
-    "fetched_at": "2026-12-08T11:39:10+05:30",
+    "fetched_at": "2026-12-08T17:27:01+00:00",
     "http_status": 200,
     "content_path": "data/raw/pages/mutual-funds-hdfc-large-cap-fund-direct-growth.html",
     "text_path": "data/raw/pages/mutual-funds-hdfc-large-cap-fund-direct-growth.txt",
-    "content_hash": "fe3f2c7c633a1865eb671bd2746e39514d59aa2014dc96a8aee8811de3576b49",
+    "content_hash": "e4e4c4b58ce796ec98a70e7d5a22731895ffcca2655121b9b3cde0b5c8e8688c",
     "char_count": 17606
   },
   {
     "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
     "page_title": "HDFC Flexi Cap Direct Plan Growth - NAV, Mutual Fund Performance & Portfolio",
-    "fetched_at": "2026-12-08T11:39:10+05:30",
+    "fetched_at": "2026-12-08T17:27:02+00:00",
     "http_status": 200,
     "content_path": "data/raw/pages/mutual-funds-hdfc-equity-fund-direct-growth.html",
     "text_path": "data/raw/pages/mutual-funds-hdfc-equity-fund-direct-growth.txt",
-    "content_hash": "a006d4a8c0fa8ed96fe6d2e25a6a00c884bbef0876df7b6804a1d09b60f748b4",
+    "content_hash": "74eaa48673878383095af7971a4f6b9ce969ef23faa105d64c4a275bdf11e4ea",
     "char_count": 19748
   },
   {
     "source_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
     "page_title": "HDFC ELSS Tax Saver Fund Direct Plan Growth - NAV, Mutual Fund Performance & Portfolio",
-    "fetched_at": "2026-12-08T11:39:11+05:30",
+    "fetched_at": "2026-12-08T17:27:02+00:00",
     "http_status": 200,
     "content_path": "data/raw/pages/mutual-funds-hdfc-elss-tax-saver-fund-direct-plan-growth.html",
     "text_path": "data/raw/pages/mutual-funds-hdfc-elss-tax-saver-fund-direct-plan-growth.txt",
-    "content_hash": "fa40c8ad40ea17032280c77e6f2d09ff80c0fc21b4623f310df8c754622d28c1",
+    "content_hash": "ad14191bbbdf01193213091eb8cb32f45d21cd79ec0aa4395f3e80656a321c48",
     "char_count": 17841
   },
   {
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
     "page_title": "HDFC Mid Cap Fund Direct Growth - NAV, Mutual Fund Performance & Portfolio",
-    "fetched_at": "2026-12-08T11:39:12+05:30",
+    "fetched_at": "2026-12-08T17:27:02+00:00",
     "http_status": 200,
     "content_path": "data/raw/pages/mutual-funds-hdfc-mid-cap-fund-direct-growth.html",
     "text_path": "data/raw/pages/mutual-funds-hdfc-mid-cap-fund-direct-growth.txt",
-    "content_hash": "bc211c5f4262503931167c9fc82752b0ec967ea6c3d0f3a7a6ca236ceec227e2",
+    "content_hash": "b0f8c4b6b0ffcda177701aa0a7b63e1ea4b8346881e8238069ee7dd5219e6912",
     "char_count": 19315
   }
 ]
