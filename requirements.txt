@@ -8,3 +8,6 @@ chromadb>=0.5.0
 groq>=0.11.0
 pytest>=8.0.0
 streamlit>=1.30.0
+
+# Better HTML/document extraction (used by ingest; falls back to BeautifulSoup if unavailable)
+docling>=2.0.0
